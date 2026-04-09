@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Blog Marce</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- ══ HERO ══ -->
+    <header class="hero">
+        <button class="hero-scroll-btn" onclick="document.querySelector('.about').scrollIntoView({behavior:'smooth'})">
+            <div class="hsb-ring">
+                <div class="hsb-corner hsb-tl"></div>
+                <div class="hsb-corner hsb-tr"></div>
+                <div class="hsb-corner hsb-bl"></div>
+                <div class="hsb-corner hsb-br"></div>
+                <!-- marco exterior animado (mira) -->
+                <div class="hsb-sight">
+                    <div class="hsb-sight-corner hsb-tl"></div>
+                    <div class="hsb-sight-corner hsb-tr"></div>
+                    <div class="hsb-sight-corner hsb-bl"></div>
+                    <div class="hsb-sight-corner hsb-br"></div>
+                </div>
+                <div class="hsb-inner">
+                    <span class="hsb-label">SCROLL</span>
+                    <span class="hsb-arrow">&#8964;</span>
+                </div>
+            </div>
+        </button>
+    </header>
+
+    <!-- ══ MAIN CONTENT ══ -->
+    <main class="main-content">
+
+    <!-- ══ ABOUT ══ -->
+    <section class="about">
+        <p class="section-label">// about this blog</p>
+        <div class="about-card">
+            <div class="about-avatar">
+                <img src="assets/profile.png" alt="Profile">
+                <div class="avatar-ring"></div>
+            </div>
+            <div class="about-text">
+                <p>
+                    Throughout this learning journey in the English area, I have developed different projects such as
+                    videos, audio recordings, forums, and written activities, which have helped me strengthen my
+                    communication skills in a second language.
+                    <br><br>
+                    This blog is a space where I share part of that journey. I invite you to join me and explore the
+                    work I have created, as well as the experiences that have contributed to my personal and
+                    professional growth.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ VIDEOS ══ -->
+    <section class="videos">
+        <div class="section-header">
+            <div>
+                <p class="section-label">// featured videos</p>
+                <h2 class="section-title">English <span>Videos</span></h2>
+            </div>
+            <span class="section-count">01 / VIDEOS</span>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="card-corner"></div>
+                <div class="card-image">
+                    <img src="assets/video1.jpg" alt="Entrevista virtual">
+                    <div class="card-image-overlay"></div>
+                    <button class="play-button" type="button" data-video="assets/video1.mp4">▶</button>
+                    <span class="card-badge">// PROJECT_01</span>
+                </div>
+                <div class="card-body">
+                    <h3>Virtual Job Interview</h3>
+                    <p>My classmate Fabián Yela and I conducted a job interview simulation — talking about skills,
+                        experience, and professional expectations. A moment of reflection on facing insecurities
+                        in a foreign language.</p>
+                </div>
+                <div class="card-actions">
+                    <button class="like-btn" data-slug="video1">❤ <span class="like-count" data-slug="video1">0</span></button>
+                </div>
+                <div class="comments-section">
+                    <button class="comments-toggle" type="button">
+                        <span>// comments</span>
+                        <i class="toggle-icon">▾</i>
+                    </button>
+                    <div class="comments-body">
+                        <div class="comments-list" data-slug="video1"></div>
+                        <form class="comment-form" data-slug="video1">
+                            <input class="comment-name" type="text" placeholder="Tu nombre" maxlength="100" required>
+                            <textarea class="comment-text" placeholder="Escribe un comentario..." maxlength="1000" required></textarea>
+                            <button type="submit">Enviar</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-corner"></div>
+                <div class="card-image">
+                    <img src="assets/video2.jpg" alt="The One I Call Family">
+                    <div class="card-image-overlay"></div>
+                    <button class="play-button" type="button" data-video="assets/video2.mp4">▶</button>
+                    <span class="card-badge">// PROJECT_02</span>
+                </div>
+                <div class="card-body">
+                    <h3>The One I Call Family</h3>
+                    <p>I invited my husband to participate, highlighting his personality, hobbies, and personal
+                        details. Capturing meaningful moments through photographs and turning them into a
+                        heartfelt visual story.</p>
+                </div>
+                <div class="card-actions">
+                    <button class="like-btn" data-slug="video2">❤ <span class="like-count" data-slug="video2">0</span></button>
+                </div>
+                <div class="comments-section">
+                    <button class="comments-toggle" type="button">
+                        <span>// comments</span>
+                        <i class="toggle-icon">▾</i>
+                    </button>
+                    <div class="comments-body">
+                        <div class="comments-list" data-slug="video2"></div>
+                        <form class="comment-form" data-slug="video2">
+                            <input class="comment-name" type="text" placeholder="Tu nombre" maxlength="100" required>
+                            <textarea class="comment-text" placeholder="Escribe un comentario..." maxlength="1000" required></textarea>
+                            <button type="submit">Enviar</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-corner"></div>
+                <div class="card-image">
+                    <img src="assets/video3.jpg" alt="A Corner of Bogotá">
+                    <div class="card-image-overlay"></div>
+                    <button class="play-button" type="button" data-video="assets/video3.mp4">▶</button>
+                    <span class="card-badge">// PROJECT_03</span>
+                </div>
+                <div class="card-body">
+                    <h3>A Corner of Bogotá</h3>
+                    <p>Talking about the Bogotá Botanical Garden — its green landscapes, fresh air, and cultural
+                        richness. A personal challenge: stepping out of my comfort zone and speaking in front
+                        of the camera.</p>
+                </div>
+                <div class="card-actions">
+                    <button class="like-btn" data-slug="video3">❤ <span class="like-count" data-slug="video3">0</span></button>
+                </div>
+                <div class="comments-section">
+                    <button class="comments-toggle" type="button">
+                        <span>// comments</span>
+                        <i class="toggle-icon">▾</i>
+                    </button>
+                    <div class="comments-body">
+                        <div class="comments-list" data-slug="video3"></div>
+                        <form class="comment-form" data-slug="video3">
+                            <input class="comment-name" type="text" placeholder="Tu nombre" maxlength="100" required>
+                            <textarea class="comment-text" placeholder="Escribe un comentario..." maxlength="1000" required></textarea>
+                            <button type="submit">Enviar</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ══ EXTRAS ══ -->
+    <section class="extras">
+        <div class="section-header">
+            <div>
+                <p class="section-label">// additional work</p>
+                <h2 class="section-title">Reflections <span>&amp; Thoughts</span></h2>
+            </div>
+            <span class="section-count">02 / REFLECTIONS</span>
+        <div class="extras-grid">
+            <div class="extra-card" data-extra="reflexion" style="cursor:pointer">
+                <div class="extra-card-img">
+                    <img src="assets/to-discuss.jpg" alt="Reflexiones">
+                    <div class="extra-card-overlay"><span>Ver más ↗</span></div>
+                </div>
+                <div class="extra-card-body">
+                    <h3>To discuss possible solutions to problems within social contexts</h3>
+                    <p>A forum on workplace sustainability shared ideas on saving energy, eco-friendly incentives, and engaging employees in greener practices.</p>
+                </div>
+                <div class="card-actions">
+                    <button class="like-btn" data-slug="reflexion">❤ <span class="like-count" data-slug="reflexion">0</span></button>
+                </div>
+                <div class="comments-section">
+                    <button class="comments-toggle" type="button">
+                        <span>// comments</span>
+                        <i class="toggle-icon">▾</i>
+                    </button>
+                    <div class="comments-body">
+                        <div class="comments-list" data-slug="reflexion"></div>
+                        <form class="comment-form" data-slug="reflexion">
+                            <input class="comment-name" type="text" placeholder="Tu nombre" maxlength="100" required>
+                            <textarea class="comment-text" placeholder="Escribe un comentario..." maxlength="1000" required></textarea>
+                            <button type="submit">Enviar</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="extra-card" data-extra="sharingLife" style="cursor:pointer">
+                <div class="extra-card-img">
+                    <img src="assets/Sharing-life-experiences.jpg" alt="Mapa mental">
+                    <div class="extra-card-overlay"><span>Ver más ↗</span></div>
+                </div>
+                <div class="extra-card-body">
+                    <h3>Sharing life experiences</h3>
+                    <p>A work challenge involving reduced hours helped me develop adaptability, communication, and decision-making skills. I used the time for personal growth and studies, and the situation was resolved positively with improved workload later.</p>
+                </div>
+                <div class="card-actions">
+                    <button class="like-btn" data-slug="sharingLife">❤ <span class="like-count" data-slug="sharingLife">0</span></button>
+                </div>
+                <div class="comments-section">
+                    <button class="comments-toggle" type="button">
+                        <span>// comments</span>
+                        <i class="toggle-icon">▾</i>
+                    </button>
+                    <div class="comments-body">
+                        <div class="comments-list" data-slug="sharingLife"></div>
+                        <form class="comment-form" data-slug="sharingLife">
+                            <input class="comment-name" type="text" placeholder="Tu nombre" maxlength="100" required>
+                            <textarea class="comment-text" placeholder="Escribe un comentario..." maxlength="1000" required></textarea>
+                            <button type="submit">Enviar</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- ══ MIND MAP ══ -->
+    <section class="mindmap-section">
+        <div class="mindmap-inner">
+            <div class="section-header">
+                <div>
+                    <p class="section-label">// visual thinking</p>
+                    <h2 class="section-title">Mind <span>Map</span></h2>
+                </div>
+                <span class="section-count">03 / MINMAP</span>
+            </div>
+            <div class="mindmap-content">
+                <div class="mindmap-placeholder" id="mindmapThumb">
+                    <div class="mm-corner mm-tl"></div>
+                    <div class="mm-corner mm-tr"></div>
+                    <div class="mm-corner mm-bl"></div>
+                    <div class="mm-corner mm-br"></div>
+                    <img src="assets/mind_map.jpeg" alt="Mind Map">
+                    <div class="mm-zoom-hint">🔍 Ver completo</div>
+                </div>
+                <div class="mindmap-text">
+                    <p class="section-label">// description</p>
+                    <p class="mindmap-desc">A visual representation of key concepts and ideas developed throughout the English learning journey. This mind map organizes topics, connections, and insights in a structured and creative way.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ PODCAST ══ -->
+    <section class="podcast-section">
+        <div class="podcast-inner">
+            <div class="section-header">
+                <div>
+                    <p class="section-label">// audio content</p>
+                    <h2 class="section-title">Pod<span>casts</span></h2>
+                </div>
+                <span class="section-count">04 / PODCASTS</span>
+            </div>
+            <div class="podcast-layout">
+                <!-- imagen izquierda -->
+                <div class="podcast-cover">
+                    <div class="mm-corner mm-tl"></div>
+                    <div class="mm-corner mm-tr"></div>
+                    <div class="mm-corner mm-bl"></div>
+                    <div class="mm-corner mm-br"></div>
+                    <img src="assets/podcast.png" alt="Podcast cover">
+                </div>
+                <!-- tarjetas derecha -->
+                <div class="podcast-cards-col">
+                    <div class="podcast-card">
+                        <div class="podcast-card-corner"></div>
+                        <div class="podcast-waveform">
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                        </div>
+                        <div class="podcast-info">
+                            <p class="podcast-ep">// EP_01</p>
+                            <h3>Episode One</h3>
+                            <p class="podcast-desc">In this section, I present a brief reflection on my academic and professional journey, highlighting the importance of flexibility, adaptability, leadership, and professional responsibility.
+
+These elements have been essential in facing challenges and continuing to grow both personally and professionally.</p>
+                        </div>
+                        <div class="podcast-player">
+                            <audio controls>
+                                <source src="assets/podcast-1.mp3" type="audio/mpeg">
+                                Tu navegador no soporta audio.
+                            </audio>
+                        </div>
+                        <div class="card-actions">
+                            <button class="like-btn" data-slug="podcast1">❤ <span class="like-count" data-slug="podcast1">0</span></button>
+                        </div>
+                        <div class="comments-section">
+                            <button class="comments-toggle" type="button">
+                                <span>// comments</span>
+                                <i class="toggle-icon">▾</i>
+                            </button>
+                            <div class="comments-body">
+                                <div class="comments-list" data-slug="podcast1"></div>
+                                <form class="comment-form" data-slug="podcast1">
+                                    <input class="comment-name" type="text" placeholder="Tu nombre" maxlength="100" required>
+                                    <textarea class="comment-text" placeholder="Escribe un comentario..." maxlength="1000" required></textarea>
+                                    <button type="submit">Enviar</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+        <p class="footer-text">© 2026 — Blog <span>Marce</span> — All systems online</p>
+    </footer>
+
+    <!-- ══ EXTRA MODAL ══ -->
+    <div class="extra-modal" id="extraModal">
+        <div class="extra-modal-content">
+            <button class="extra-modal-close" type="button">×</button>
+            <div class="extra-modal-img">
+                <img id="extraModalImg" src="" alt="">
+                <div class="extra-modal-scroll-hint">
+                    <span>scroll</span>
+                    <div class="scroll-arrow">&#8964;</div>
+                </div>
+            </div>
+            <div class="extra-modal-body">
+                <p class="extra-modal-label">// Reflections & Thoughts</p>
+                <h2 id="extraModalTitle"></h2>
+                <p id="extraModalText"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ IMAGE ZOOM MODAL ══ -->
+    <div class="img-zoom-modal" id="imgZoomModal">
+        <button class="img-zoom-close" type="button">×</button>
+        <img id="imgZoomSrc" src="assets/mind_map.jpeg" alt="Mind Map">
+    </div>
+
+    <!-- ══ VIDEO MODAL ══ -->
+    <div class="video-modal" id="videoModal">
+        <div class="video-modal-content">
+            <button class="close-video" type="button">×</button>
+            <video controls id="modalVideo">
+                <source src="" type="video/mp4">
+            </video>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/blog.js"></script>
+</body>
+
+</html>
